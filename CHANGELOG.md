@@ -1,3 +1,9 @@
-## 0.0.1 - 2024-01-19
+## 1.0.0
 
-* TODO: Describe initial release.
+* Updated version compatibility for Dart 3 and Flutter 3.10.
+* Improved README documentation.
+* Implemented `TablePagination` widget.
+
+## 0.0.1
+
+* Initial release.

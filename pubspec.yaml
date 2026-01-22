@@ -1,11 +1,11 @@
 name: table_pagination
 description: The package helps to implement pagination in table. User can have multiple pages and need to load data according to the offset so this package will help to show the desired amount of data in a page.
-version: 0.0.1
-homepage: https://pub.dev/packages/table_paginationn
+version: 1.0.0
+homepage: https://pub.dev/packages/table_pagination
 
 environment:
-  sdk: '>=2.19.6 <3.0.0'
-  flutter: ">=1.17.0"
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
 
 dependencies:
   flutter:
